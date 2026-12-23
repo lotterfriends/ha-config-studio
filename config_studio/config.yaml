@@ -1,0 +1,39 @@
+name: Config Studio
+version: "1.0.0"
+slug: config_studio
+description: Modern editor for all Home Assistant configuration files, with drag and drop upload
+url: https://github.com/lotterfriends/ha-config-studio
+arch:
+  - aarch64
+  - amd64
+startup: application
+init: true
+ingress: true
+# Without streaming, Supervisor refuses uploads above 16 MB.
+ingress_stream: true
+panel_icon: mdi:file-document-edit-outline
+panel_title: Config Studio
+homeassistant_api: true
+map:
+  - type: homeassistant_config
+    read_only: false
+    path: /homeassistant
+  - type: all_app_configs
+    read_only: false
+    path: /addon_configs
+  - type: share
+    read_only: false
+  - type: ssl
+    read_only: false
+  - type: media
+    read_only: false
+  - type: backup
+    read_only: false
+options:
+  exclude:
+    - __pycache__
+  log_level: info
+schema:
+  exclude:
+    - str
+  log_level: list(debug|info|warning|error)

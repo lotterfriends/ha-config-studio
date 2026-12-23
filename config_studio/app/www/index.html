@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>Config Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="static/main.css?v=1.0.0">
+</head>
+<body>
+<div id="app">
+  <nav id="activity"></nav>
+  <aside id="side"></aside>
+  <div id="sash"></div>
+  <main id="main">
+    <div id="tabs" role="tablist"></div>
+    <div id="crumbs"></div>
+    <div id="stage">
+      <div id="editor"></div>
+      <div id="diff" hidden></div>
+      <div id="preview" hidden></div>
+      <div id="welcome"></div>
+    </div>
+  </main>
+  <footer id="status"></footer>
+</div>
+<div id="drop" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+<script type="module" src="static/main.js?v=1.0.0"></script>
+</body>
+</html>

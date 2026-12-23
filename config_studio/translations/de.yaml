@@ -1,0 +1,7 @@
+configuration:
+  exclude:
+    name: Ausgeblendete Dateien
+    description: Namen oder Muster wie "*.db", die der Editor nicht anzeigt.
+  log_level:
+    name: Protokollstufe
+    description: Wie ausführlich der Editor ins Protokoll schreibt.
